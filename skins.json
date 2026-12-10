@@ -1,12 +1,12 @@
 {
- "updated": "09/12/2026",
+ "updated": "10/12/2026",
  "players": [
   {
    "name": "ZywOo",
    "steamid": "76561198113666193",
    "team": "Team Vitality",
    "status": "public",
-   "updated": "09/12/2026",
+   "updated": "10/12/2026",
    "items": [
     {
      "id": "54107854455",
@@ -24,8 +24,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "211e3f220fba8dba",
-     "price": 70.39,
-     "priceEur": 64.7
+     "price": 70.38,
+     "priceEur": 64.84
     },
     {
      "id": "50934991444",
@@ -43,8 +43,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "60a66e9ca2e284c5",
-     "price": 39,
-     "priceEur": 35.85
+     "price": 39.61,
+     "priceEur": 36.49
     },
     {
      "id": "50655460263",
@@ -62,8 +62,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ea479b3b9510499b",
-     "price": 74.59,
-     "priceEur": 68.56
+     "price": 68.36,
+     "priceEur": 62.98
     },
     {
      "id": "50627939129",
@@ -81,8 +81,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "f7e27192befc1b91",
-     "price": 6.73,
-     "priceEur": 6.19
+     "price": 6.84,
+     "priceEur": 6.3
     },
     {
      "id": "50626093082",
@@ -100,8 +100,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "60a66e9ca2e284c5",
-     "price": 18.45,
-     "priceEur": 16.96
+     "price": 18.42,
+     "priceEur": 16.97
     },
     {
      "id": "50476810289",
@@ -119,8 +119,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e581cc052c97eed9",
-     "price": 0.7,
-     "priceEur": 0.64
+     "price": 0.71,
+     "priceEur": 0.65
     },
     {
      "id": "50476658766",
@@ -138,8 +138,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "a29de50856faf034",
-     "price": 56.13,
-     "priceEur": 51.59
+     "price": 54.79,
+     "priceEur": 50.47
     },
     {
      "id": "50414832731",
@@ -157,8 +157,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1d8e120937e1a7aa",
-     "price": 670,
-     "priceEur": 615.81
+     "price": 670.82,
+     "priceEur": 617.98
     },
     {
      "id": "50414781273",
@@ -176,8 +176,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "aa9f883630d70956",
-     "price": 74.88,
-     "priceEur": 68.82
+     "price": 77.45,
+     "priceEur": 71.35
     },
     {
      "id": "50414539580",
@@ -196,7 +196,7 @@
      "souvenir": false,
      "image": "0ad7e7fec0e67943",
      "price": 10.61,
-     "priceEur": 9.75
+     "priceEur": 9.77
     },
     {
      "id": "50414526856",
@@ -233,7 +233,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6cc41cb57b4f83db",
-     "price": 4.22,
+     "price": 4.21,
      "priceEur": 3.88
     },
     {
@@ -252,8 +252,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "37245ea6a465839f",
-     "price": 1.29,
-     "priceEur": 1.19
+     "price": 1.3,
+     "priceEur": 1.2
     },
     {
      "id": "50375546429",
@@ -271,8 +271,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5489101756c4457b",
-     "price": 7.63,
-     "priceEur": 7.01
+     "price": 7.7,
+     "priceEur": 7.09
     },
     {
      "id": "50375477099",
@@ -290,7 +290,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "fd840e1c7e193ce8",
-     "price": 10.47,
+     "price": 10.44,
      "priceEur": 9.62
     },
     {
@@ -309,8 +309,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "715d4d9f2b481e66",
-     "price": 4.25,
-     "priceEur": 3.91
+     "price": 4.48,
+     "priceEur": 4.13
     },
     {
      "id": "50158280890",
@@ -329,7 +329,7 @@
      "souvenir": false,
      "image": "ef34c202f5b0de75",
      "price": 360,
-     "priceEur": 330.88
+     "priceEur": 331.64
     },
     {
      "id": "50158280876",
@@ -347,8 +347,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ee2cca0908cc2c5d",
-     "price": 42.12,
-     "priceEur": 38.71
+     "price": 41.88,
+     "priceEur": 38.58
     },
     {
      "id": "50158280845",
@@ -367,7 +367,7 @@
      "souvenir": false,
      "image": "20a3f5f50efd1151",
      "price": 266.99,
-     "priceEur": 245.4
+     "priceEur": 245.96
     },
     {
      "id": "50002492161",
@@ -385,8 +385,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "08d32c815eb65fad",
-     "price": 404,
-     "priceEur": 371.32
+     "price": 406.26,
+     "priceEur": 374.26
     },
     {
      "id": "49408131980",
@@ -404,8 +404,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "18e35e89198887a2",
-     "price": 104.47,
-     "priceEur": 96.02
+     "price": 108.65,
+     "priceEur": 100.09
     },
     {
      "id": "49202818643",
@@ -423,8 +423,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7d5aac050f532aed",
-     "price": 70.63,
-     "priceEur": 64.92
+     "price": 69.47,
+     "priceEur": 64
     },
     {
      "id": "47641566718",
@@ -442,8 +442,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e14b4c7df71f46f1",
-     "price": 0.04,
-     "priceEur": 0.04
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "47623856164",
@@ -481,7 +481,7 @@
      "souvenir": false,
      "image": "f3cd38a56e050b74",
      "price": 4700,
-     "priceEur": 4319.85
+     "priceEur": 4329.8
     },
     {
      "id": "46153207670",
@@ -537,8 +537,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "e7f7781b97b58787",
-     "price": 0.18,
-     "priceEur": 0.17
+     "price": 0.16,
+     "priceEur": 0.15
     },
     {
      "id": "44296321132",
@@ -556,8 +556,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "93603dec8f150a18",
-     "price": 1244.99,
-     "priceEur": 1144.29
+     "price": 1238.7,
+     "priceEur": 1141.13
     },
     {
      "id": "44004357147",
@@ -670,8 +670,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c9928935780a6895",
-     "price": 0.07,
-     "priceEur": 0.06
+     "price": 0.1,
+     "priceEur": 0.09
     },
     {
      "id": "44004343430",
@@ -765,8 +765,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "ae8548f9f4f94c17",
-     "price": 0.52,
-     "priceEur": 0.48
+     "price": 0.5,
+     "priceEur": 0.46
     },
     {
      "id": "44004333963",
@@ -803,8 +803,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "b39aa2b7edf8ea2d",
-     "price": 0.56,
-     "priceEur": 0.51
+     "price": 0.58,
+     "priceEur": 0.53
     },
     {
      "id": "44004329406",
@@ -841,8 +841,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5f2486c030812983",
-     "price": 0.17,
-     "priceEur": 0.16
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "44004322382",
@@ -937,7 +937,7 @@
      "souvenir": false,
      "image": "3eb9035dbddca347",
      "price": 323.28,
-     "priceEur": 297.13
+     "priceEur": 297.82
     },
     {
      "id": "43806382694",
@@ -1127,7 +1127,7 @@
      "souvenir": false,
      "image": "7c368aa4021a3fdd",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "43806354632",
@@ -1145,8 +1145,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "381b49ee02489c10",
-     "price": 0.16,
-     "priceEur": 0.15
+     "price": 0.15,
+     "priceEur": 0.14
     },
     {
      "id": "43806353079",
@@ -1164,8 +1164,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1dd569511d7e5f31",
-     "price": 0.18,
-     "priceEur": 0.17
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "43806351259",
@@ -1184,7 +1184,7 @@
      "souvenir": false,
      "image": "1e46221b7a38fd3b",
      "price": 0.19,
-     "priceEur": 0.17
+     "priceEur": 0.18
     },
     {
      "id": "43806347546",
@@ -1202,8 +1202,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1dd569511d7e5f31",
-     "price": 0.18,
-     "priceEur": 0.17
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "43806342709",
@@ -1297,8 +1297,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1dd569511d7e5f31",
-     "price": 0.09,
-     "priceEur": 0.08
+     "price": 0.13,
+     "priceEur": 0.12
     },
     {
      "id": "43806330935",
@@ -1354,8 +1354,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "dd5b537ea0f2f95e",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.18,
+     "priceEur": 0.17
     },
     {
      "id": "43806326547",
@@ -1392,8 +1392,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "dd5b537ea0f2f95e",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.18,
+     "priceEur": 0.17
     },
     {
      "id": "43806322664",
@@ -1411,8 +1411,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "325bd03fcf49cd1a",
-     "price": 0.13,
-     "priceEur": 0.12
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "43806320904",
@@ -1488,7 +1488,7 @@
      "souvenir": false,
      "image": "a54ae2e82c29f067",
      "price": 0.19,
-     "priceEur": 0.17
+     "priceEur": 0.18
     },
     {
      "id": "43806304451",
@@ -1506,8 +1506,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e030a3040f25d3b8",
-     "price": 0.29,
-     "priceEur": 0.27
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "43806302630",
@@ -1525,8 +1525,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "32f4606df8d0200e",
-     "price": 0.46,
-     "priceEur": 0.42
+     "price": 0.45,
+     "priceEur": 0.41
     },
     {
      "id": "43806292215",
@@ -1544,8 +1544,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "acab695838ec1f6d",
-     "price": 2.94,
-     "priceEur": 2.7
+     "price": 2.9,
+     "priceEur": 2.67
     },
     {
      "id": "43806242727",
@@ -1582,8 +1582,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "62e01bc47182df59",
-     "price": 0.41,
-     "priceEur": 0.38
+     "price": 0.4,
+     "priceEur": 0.37
     },
     {
      "id": "43806239761",
@@ -1601,8 +1601,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "b5604f42ce31249f",
-     "price": 0.25,
-     "priceEur": 0.23
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "43806238535",
@@ -1621,7 +1621,7 @@
      "souvenir": false,
      "image": "74307c5eb3846cf8",
      "price": 0.19,
-     "priceEur": 0.17
+     "priceEur": 0.18
     },
     {
      "id": "43806236957",
@@ -1639,8 +1639,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "b5604f42ce31249f",
-     "price": 0.19,
-     "priceEur": 0.17
+     "price": 0.2,
+     "priceEur": 0.18
     },
     {
      "id": "43806234195",
@@ -1697,7 +1697,7 @@
      "souvenir": false,
      "image": "74307c5eb3846cf8",
      "price": 0.19,
-     "priceEur": 0.17
+     "priceEur": 0.18
     },
     {
      "id": "43806223666",
@@ -1715,8 +1715,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "cf9ef98417c4c050",
-     "price": 0.39,
-     "priceEur": 0.36
+     "price": 0.37,
+     "priceEur": 0.34
     },
     {
      "id": "43806222297",
@@ -1734,8 +1734,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e0fb6120c58f6eab",
-     "price": 0.23,
-     "priceEur": 0.21
+     "price": 0.21,
+     "priceEur": 0.19
     },
     {
      "id": "43806221041",
@@ -1772,8 +1772,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e030a3040f25d3b8",
-     "price": 0.29,
-     "priceEur": 0.27
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "43806217918",
@@ -1791,8 +1791,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "696300c1771af90d",
-     "price": 1.78,
-     "priceEur": 1.64
+     "price": 1.8,
+     "priceEur": 1.66
     },
     {
      "id": "43806216447",
@@ -1829,8 +1829,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "74307c5eb3846cf8",
-     "price": 0.42,
-     "priceEur": 0.39
+     "price": 0.41,
+     "priceEur": 0.38
     },
     {
      "id": "43806201883",
@@ -1867,8 +1867,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "d6858e1f54da2087",
-     "price": 3.19,
-     "priceEur": 2.93
+     "price": 3.03,
+     "priceEur": 2.79
     },
     {
      "id": "43806198704",
@@ -1886,8 +1886,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "abf47fb2e2e9c9f9",
-     "price": 0.22,
-     "priceEur": 0.2
+     "price": 0.26,
+     "priceEur": 0.24
     },
     {
      "id": "43806194932",
@@ -1905,8 +1905,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f751853f9d27ac71",
-     "price": 0.79,
-     "priceEur": 0.73
+     "price": 0.82,
+     "priceEur": 0.76
     },
     {
      "id": "43806192750",
@@ -1924,8 +1924,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4954de457c83c55b",
-     "price": 1.49,
-     "priceEur": 1.37
+     "price": 1.45,
+     "priceEur": 1.34
     },
     {
      "id": "43806190656",
@@ -1943,8 +1943,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "945417013c8ebc19",
-     "price": 0.29,
-     "priceEur": 0.27
+     "price": 0.31,
+     "priceEur": 0.29
     },
     {
      "id": "43806188853",
@@ -1981,8 +1981,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "60b5c37b166aa5be",
-     "price": 3460.71,
-     "priceEur": 3180.8
+     "price": 3475.71,
+     "priceEur": 3201.94
     },
     {
      "id": "43805950354",
@@ -2000,8 +2000,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "032a66c51354150a",
-     "price": 351.22,
-     "priceEur": 322.81
+     "price": 347.26,
+     "priceEur": 319.91
     },
     {
      "id": "43805927416",
@@ -2019,8 +2019,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6523e608042e7176",
-     "price": 0.28,
-     "priceEur": 0.26
+     "price": 0.27,
+     "priceEur": 0.25
     },
     {
      "id": "43805885871",
@@ -2209,8 +2209,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f2f7b898db0d66e7",
-     "price": 1.9,
-     "priceEur": 1.75
+     "price": 1.72,
+     "priceEur": 1.58
     },
     {
      "id": "43805845378",
@@ -2247,8 +2247,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "bc4049c02c296914",
-     "price": 0.04,
-     "priceEur": 0.04
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "43805841129",
@@ -2285,8 +2285,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "9384bf9d7da63a07",
-     "price": 0.82,
-     "priceEur": 0.75
+     "price": 0.79,
+     "priceEur": 0.73
     },
     {
      "id": "43805835626",
@@ -2380,7 +2380,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ffd81fd2edad9a54",
-     "price": 0.07,
+     "price": 0.06,
      "priceEur": 0.06
     },
     {
@@ -2475,8 +2475,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f538eac113798593",
-     "price": 0.27,
-     "priceEur": 0.25
+     "price": 0.3,
+     "priceEur": 0.28
     },
     {
      "id": "43805811036",
@@ -2514,7 +2514,7 @@
      "souvenir": false,
      "image": "1787d15b58e60318",
      "price": 0.19,
-     "priceEur": 0.17
+     "priceEur": 0.18
     },
     {
      "id": "43805807845",
@@ -2570,7 +2570,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ffd81fd2edad9a54",
-     "price": 0.07,
+     "price": 0.06,
      "priceEur": 0.06
     },
     {
@@ -2760,8 +2760,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6aee58e2ab02fb07",
-     "price": 0.69,
-     "priceEur": 0.63
+     "price": 0.67,
+     "priceEur": 0.62
     },
     {
      "id": "43805749583",
@@ -2798,8 +2798,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "23ad28d2b1d64de4",
-     "price": 3.25,
-     "priceEur": 2.99
+     "price": 3.26,
+     "priceEur": 3
     },
     {
      "id": "43805745257",
@@ -2931,8 +2931,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5f2486c030812983",
-     "price": 0.17,
-     "priceEur": 0.16
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "43805728316",
@@ -3197,8 +3197,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c9928935780a6895",
-     "price": 0.07,
-     "priceEur": 0.06
+     "price": 0.1,
+     "priceEur": 0.09
     },
     {
      "id": "43635443307",
@@ -3331,7 +3331,7 @@
      "souvenir": false,
      "image": "569ed0d61f0468e1",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "43635373506",
@@ -3425,8 +3425,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "8bfd0242da7e784b",
-     "price": 0.05,
-     "priceEur": 0.05
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "43635346781",
@@ -3445,7 +3445,7 @@
      "souvenir": false,
      "image": "0c01fd1bd93ef95c",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "43635342023",
@@ -3653,8 +3653,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5f2486c030812983",
-     "price": 0.79,
-     "priceEur": 0.73
+     "price": 0.8,
+     "priceEur": 0.74
     },
     {
      "id": "43635175118",
@@ -3710,7 +3710,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1c1ed72ac4f7899a",
-     "price": 0.07,
+     "price": 0.06,
      "priceEur": 0.06
     },
     {
@@ -3805,8 +3805,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c9928935780a6895",
-     "price": 0.07,
-     "priceEur": 0.06
+     "price": 0.1,
+     "priceEur": 0.09
     },
     {
      "id": "43635135560",
@@ -3843,8 +3843,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5f2486c030812983",
-     "price": 0.17,
-     "priceEur": 0.16
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "43635126746",
@@ -3862,8 +3862,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5f2486c030812983",
-     "price": 0.17,
-     "priceEur": 0.16
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "43635122374",
@@ -3900,8 +3900,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "7bc33ae1c30a76df",
-     "price": 0.11,
-     "priceEur": 0.1
+     "price": 0.16,
+     "priceEur": 0.15
     },
     {
      "id": "43635100768",
@@ -3938,8 +3938,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "6aee58e2ab02fb07",
-     "price": 1.11,
-     "priceEur": 1.02
+     "price": 1.08,
+     "priceEur": 0.99
     },
     {
      "id": "43635091070",
@@ -3957,8 +3957,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "aeaec4719f50f4d2",
-     "price": 1.98,
-     "priceEur": 1.82
+     "price": 2.1,
+     "priceEur": 1.93
     },
     {
      "id": "43635085932",
@@ -4166,8 +4166,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "569ed0d61f0468e1",
-     "price": 0.53,
-     "priceEur": 0.49
+     "price": 0.52,
+     "priceEur": 0.48
     },
     {
      "id": "43634992229",
@@ -4223,7 +4223,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1c1ed72ac4f7899a",
-     "price": 0.07,
+     "price": 0.06,
      "priceEur": 0.06
     },
     {
@@ -4280,8 +4280,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f2f7b898db0d66e7",
-     "price": 1.9,
-     "priceEur": 1.75
+     "price": 1.72,
+     "priceEur": 1.58
     },
     {
      "id": "43634945981",
@@ -4299,7 +4299,7 @@
      "statTrak": true,
      "souvenir": false,
      "image": "58206dff35aaa8d7",
-     "price": 0.07,
+     "price": 0.06,
      "priceEur": 0.06
     },
     {
@@ -4375,8 +4375,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "bc4049c02c296914",
-     "price": 0.04,
-     "priceEur": 0.04
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "43634916642",
@@ -4451,8 +4451,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "a7f6434370109c24",
-     "price": 0.26,
-     "priceEur": 0.24
+     "price": 0.27,
+     "priceEur": 0.25
     },
     {
      "id": "43634885889",
@@ -4470,8 +4470,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "a7f6434370109c24",
-     "price": 0.37,
-     "priceEur": 0.34
+     "price": 0.32,
+     "priceEur": 0.29
     },
     {
      "id": "43634880824",
@@ -4508,8 +4508,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f2f7b898db0d66e7",
-     "price": 0.61,
-     "priceEur": 0.56
+     "price": 0.6,
+     "priceEur": 0.55
     },
     {
      "id": "43634866421",
@@ -4603,8 +4603,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "da9752d4d3dffe6b",
-     "price": 0.08,
-     "priceEur": 0.07
+     "price": 0.07,
+     "priceEur": 0.06
     },
     {
      "id": "43634822058",
@@ -4698,8 +4698,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c0c9e6e3174fb8a5",
-     "price": 0.13,
-     "priceEur": 0.12
+     "price": 0.14,
+     "priceEur": 0.13
     },
     {
      "id": "43634782080",
@@ -4736,8 +4736,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c0c9e6e3174fb8a5",
-     "price": 0.76,
-     "priceEur": 0.7
+     "price": 0.87,
+     "priceEur": 0.8
     },
     {
      "id": "43634772710",
@@ -4755,8 +4755,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "fcd199ae9b579677",
-     "price": 0.04,
-     "priceEur": 0.04
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "43634768363",
@@ -4774,8 +4774,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "2e89b35de5efb178",
-     "price": 0.08,
-     "priceEur": 0.07
+     "price": 0.06,
+     "priceEur": 0.06
     },
     {
      "id": "43634762499",
@@ -4793,8 +4793,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "318e70fcf71e108b",
-     "price": 0.1,
-     "priceEur": 0.09
+     "price": 0.09,
+     "priceEur": 0.08
     },
     {
      "id": "43634757135",
@@ -4812,8 +4812,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "2e89b35de5efb178",
-     "price": 0.08,
-     "priceEur": 0.07
+     "price": 0.06,
+     "priceEur": 0.06
     },
     {
      "id": "43634752051",
@@ -4850,8 +4850,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ffc799e382296d0a",
-     "price": 0.05,
-     "priceEur": 0.05
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "43634742860",
@@ -4945,8 +4945,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "1fc2a44622fe2b21",
-     "price": 0.76,
-     "priceEur": 0.7
+     "price": 0.79,
+     "priceEur": 0.73
     },
     {
      "id": "43512303700",
@@ -5002,8 +5002,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "bc4049c02c296914",
-     "price": 0.04,
-     "priceEur": 0.04
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "43512255247",
@@ -5040,8 +5040,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4f2b2c5802bf3e25",
-     "price": 0.11,
-     "priceEur": 0.1
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "43512192420",
@@ -5097,8 +5097,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "3c12c1d418672419",
-     "price": 0.4,
-     "priceEur": 0.37
+     "price": 0.39,
+     "priceEur": 0.36
     },
     {
      "id": "43512177775",
@@ -5154,8 +5154,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "da9752d4d3dffe6b",
-     "price": 0.08,
-     "priceEur": 0.07
+     "price": 0.07,
+     "priceEur": 0.06
     },
     {
      "id": "43512154868",
@@ -5211,8 +5211,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "0578dd1edb5814ff",
-     "price": 0.41,
-     "priceEur": 0.38
+     "price": 0.4,
+     "priceEur": 0.37
     },
     {
      "id": "43512136745",
@@ -5268,8 +5268,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7dccf258d0f24e61",
-     "price": 0.03,
-     "priceEur": 0.03
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "43512078050",
@@ -5287,8 +5287,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "9451287d415fe570",
-     "price": 0.05,
-     "priceEur": 0.05
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "43512072196",
@@ -5326,7 +5326,7 @@
      "souvenir": false,
      "image": "710da564474d77d9",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "43316803422",
@@ -5401,8 +5401,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "04c75887394ed93a",
-     "price": 233.62,
-     "priceEur": 214.72
+     "price": 245.28,
+     "priceEur": 225.96
     },
     {
      "id": "40518827427",
@@ -5420,8 +5420,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d303274aed9397ae",
-     "price": 132.96,
-     "priceEur": 122.21
+     "price": 130.8,
+     "priceEur": 120.5
     },
     {
      "id": "39868518815",
@@ -5477,8 +5477,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d0d9745e4453b742",
-     "price": 0.05,
-     "priceEur": 0.05
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "39868508775",
@@ -5553,8 +5553,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7d5aac050f532aed",
-     "price": 70.63,
-     "priceEur": 64.92
+     "price": 69.47,
+     "priceEur": 64
     },
     {
      "id": "36377868853",
@@ -5744,7 +5744,7 @@
      "souvenir": false,
      "image": "5f57d79edfcec88c",
      "price": 0.19,
-     "priceEur": 0.17
+     "priceEur": 0.18
     },
     {
      "id": "34434212053",
@@ -5762,8 +5762,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "790df53a51192e2f",
-     "price": 0.29,
-     "priceEur": 0.27
+     "price": 0.31,
+     "priceEur": 0.29
     },
     {
      "id": "34434209472",
@@ -5876,8 +5876,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "b65cee41db9abac1",
-     "price": 0.26,
-     "priceEur": 0.24
+     "price": 0.27,
+     "priceEur": 0.25
     },
     {
      "id": "34434194978",
@@ -5914,8 +5914,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1f312f6decb12b84",
-     "price": 0.34,
-     "priceEur": 0.31
+     "price": 0.42,
+     "priceEur": 0.39
     },
     {
      "id": "34434191071",
@@ -5933,8 +5933,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "bac17927bf0aa278",
-     "price": 0.35,
-     "priceEur": 0.32
+     "price": 0.33,
+     "priceEur": 0.3
     },
     {
      "id": "34434183581",
@@ -5971,8 +5971,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "9bdccb1a28b5fa6f",
-     "price": 5.47,
-     "priceEur": 5.03
+     "price": 5.4,
+     "priceEur": 4.97
     },
     {
      "id": "34434173508",
@@ -5990,8 +5990,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "26a46c8602a1b394",
-     "price": 0.19,
-     "priceEur": 0.17
+     "price": 0.2,
+     "priceEur": 0.18
     },
     {
      "id": "34434168979",
@@ -6010,7 +6010,7 @@
      "souvenir": false,
      "image": "20b4875e5be399db",
      "price": 4.36,
-     "priceEur": 4.01
+     "priceEur": 4.02
     },
     {
      "id": "34434166864",
@@ -6028,8 +6028,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "cc76b6c31ddd18a4",
-     "price": 0.28,
-     "priceEur": 0.26
+     "price": 0.27,
+     "priceEur": 0.25
     },
     {
      "id": "34434164294",
@@ -6047,8 +6047,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6ba766faf1248820",
-     "price": 0.35,
-     "priceEur": 0.32
+     "price": 0.34,
+     "priceEur": 0.31
     },
     {
      "id": "34434158036",
@@ -6066,7 +6066,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ffd81fd2edad9a54",
-     "price": 0.07,
+     "price": 0.06,
      "priceEur": 0.06
     },
     {
@@ -6085,8 +6085,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "a0228236354657f4",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.16,
+     "priceEur": 0.15
     },
     {
      "id": "34434153230",
@@ -6104,8 +6104,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4850f05ba40fa48d",
-     "price": 0.22,
-     "priceEur": 0.2
+     "price": 0.21,
+     "priceEur": 0.19
     },
     {
      "id": "34434150515",
@@ -6161,8 +6161,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "bac17927bf0aa278",
-     "price": 0.35,
-     "priceEur": 0.32
+     "price": 0.33,
+     "priceEur": 0.3
     },
     {
      "id": "34434138023",
@@ -6218,8 +6218,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "b9054fc888014b57",
-     "price": 0.27,
-     "priceEur": 0.25
+     "price": 0.29,
+     "priceEur": 0.27
     },
     {
      "id": "34434126566",
@@ -6333,7 +6333,7 @@
      "souvenir": false,
      "image": "1b474ad3f2ab551a",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "34434106100",
@@ -6351,8 +6351,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "0d8fc46f1874a9f7",
-     "price": 0.52,
-     "priceEur": 0.48
+     "price": 0.51,
+     "priceEur": 0.47
     },
     {
      "id": "34434102694",
@@ -6370,7 +6370,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ffd81fd2edad9a54",
-     "price": 0.07,
+     "price": 0.06,
      "priceEur": 0.06
     },
     {
@@ -6389,8 +6389,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "790df53a51192e2f",
-     "price": 0.29,
-     "priceEur": 0.27
+     "price": 0.31,
+     "priceEur": 0.29
     },
     {
      "id": "34434096290",
@@ -6408,8 +6408,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "10edf45d1c96e9ad",
-     "price": 0.22,
-     "priceEur": 0.2
+     "price": 0.21,
+     "priceEur": 0.19
     },
     {
      "id": "34434092031",
@@ -6484,8 +6484,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "67fefe56a873c82b",
-     "price": 0.3,
-     "priceEur": 0.28
+     "price": 0.28,
+     "priceEur": 0.26
     },
     {
      "id": "34434071405",
@@ -6541,8 +6541,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "c0c9e6e3174fb8a5",
-     "price": 1.21,
-     "priceEur": 1.11
+     "price": 1.19,
+     "priceEur": 1.1
     },
     {
      "id": "34253702423",
@@ -6598,8 +6598,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "cc76b6c31ddd18a4",
-     "price": 0.28,
-     "priceEur": 0.26
+     "price": 0.27,
+     "priceEur": 0.25
     },
     {
      "id": "34138132486",
@@ -7130,8 +7130,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "31755430069",
@@ -7168,8 +7168,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "8f31abbc7ccad13c",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "31755426074",
@@ -7206,8 +7206,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "31755423218",
@@ -7244,8 +7244,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "10edf45d1c96e9ad",
-     "price": 0.22,
-     "priceEur": 0.2
+     "price": 0.21,
+     "priceEur": 0.19
     },
     {
      "id": "31745654227",
@@ -7302,7 +7302,7 @@
      "souvenir": false,
      "image": "7c368aa4021a3fdd",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "31745640982",
@@ -7396,8 +7396,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "381b49ee02489c10",
-     "price": 0.16,
-     "priceEur": 0.15
+     "price": 0.15,
+     "priceEur": 0.14
     },
     {
      "id": "31745623785",
@@ -7416,7 +7416,7 @@
      "souvenir": false,
      "image": "7c368aa4021a3fdd",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "31745618769",
@@ -7453,8 +7453,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "325bd03fcf49cd1a",
-     "price": 0.13,
-     "priceEur": 0.12
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "31745611350",
@@ -7472,8 +7472,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "a0228236354657f4",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.16,
+     "priceEur": 0.15
     },
     {
      "id": "31745604569",
@@ -7491,8 +7491,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "39903f634a0d6a00",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.32,
+     "priceEur": 0.29
     },
     {
      "id": "31745601114",
@@ -7548,8 +7548,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "dd5b537ea0f2f95e",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.18,
+     "priceEur": 0.17
     },
     {
      "id": "31744474906",
@@ -7567,8 +7567,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "7c368aa4021a3fdd",
-     "price": 0.44,
-     "priceEur": 0.4
+     "price": 0.15,
+     "priceEur": 0.14
     },
     {
      "id": "31744401557",
@@ -7738,8 +7738,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "accd616872aabef8",
-     "price": 0.21,
-     "priceEur": 0.19
+     "price": 0.25,
+     "priceEur": 0.23
     },
     {
      "id": "31603892555",
@@ -7776,8 +7776,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "31603888187",
@@ -7814,8 +7814,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "31603883866",
@@ -8061,8 +8061,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "8f31abbc7ccad13c",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "31559180497",
@@ -8080,8 +8080,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "accd616872aabef8",
-     "price": 0.21,
-     "priceEur": 0.19
+     "price": 0.25,
+     "priceEur": 0.23
     },
     {
      "id": "31559177917",
@@ -8137,8 +8137,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "e1a8c664eaaaae72",
-     "price": 0.83,
-     "priceEur": 0.76
+     "price": 0.86,
+     "priceEur": 0.79
     },
     {
      "id": "31559171612",
@@ -8194,8 +8194,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "31559133477",
@@ -8232,8 +8232,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "74bc6edd86f8f6a7",
-     "price": 0.07,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "31559127077",
@@ -8251,8 +8251,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c39a09e07f971aba",
-     "price": 0.36,
-     "priceEur": 0.33
+     "price": 0.37,
+     "priceEur": 0.34
     },
     {
      "id": "31559105767",
@@ -8328,7 +8328,7 @@
      "souvenir": true,
      "image": "ead2fc8460ff4b08",
      "price": 13,
-     "priceEur": 11.95
+     "priceEur": 11.98
     },
     {
      "id": "31559083065",
@@ -8422,8 +8422,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "5f3a8121fe0c8333",
-     "price": 0.19,
-     "priceEur": 0.17
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "31547776129",
@@ -8441,8 +8441,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "8cd0c51262c00984",
-     "price": 1.46,
-     "priceEur": 1.34
+     "price": 1.2,
+     "priceEur": 1.11
     },
     {
      "id": "31547774241",
@@ -8479,8 +8479,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "74bc6edd86f8f6a7",
-     "price": 0.07,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "31547770110",
@@ -8498,8 +8498,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "31547768146",
@@ -8574,8 +8574,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "479d373a346ba5d0",
-     "price": 0.09,
-     "priceEur": 0.08
+     "price": 0.1,
+     "priceEur": 0.09
     },
     {
      "id": "31547757056",
@@ -8593,8 +8593,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "31547755238",
@@ -8631,8 +8631,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "99b585b7c288b655",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "31547750871",
@@ -8650,8 +8650,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "74bc6edd86f8f6a7",
-     "price": 0.07,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "31547747506",
@@ -8669,8 +8669,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "0c68267d74b58a57",
-     "price": 0.9,
-     "priceEur": 0.83
+     "price": 0.91,
+     "priceEur": 0.84
     },
     {
      "id": "31547744345",
@@ -8688,8 +8688,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "31547736443",
@@ -8707,8 +8707,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "a413acccd36b7630",
-     "price": 112.67,
-     "priceEur": 103.56
+     "price": 117.02,
+     "priceEur": 107.8
     },
     {
      "id": "31547734374",
@@ -8745,8 +8745,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "59900e01064dd596",
-     "price": 0.26,
-     "priceEur": 0.24
+     "price": 0.23,
+     "priceEur": 0.21
     },
     {
      "id": "31125697276",
@@ -8783,7 +8783,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1c922d16aeeb0089",
-     "price": 0.31,
+     "price": 0.3,
      "priceEur": 0.28
     },
     {
@@ -8878,8 +8878,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "30631346599",
@@ -8897,8 +8897,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "8f31abbc7ccad13c",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "30631345134",
@@ -8954,8 +8954,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "3f9806b5703896b4",
-     "price": 0.19,
-     "priceEur": 0.17
+     "price": 0.25,
+     "priceEur": 0.23
     },
     {
      "id": "30631336009",
@@ -8992,8 +8992,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "30631333648",
@@ -9030,8 +9030,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "74bc6edd86f8f6a7",
-     "price": 0.07,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "30631330940",
@@ -9106,8 +9106,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "8f31abbc7ccad13c",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "30631324553",
@@ -9220,8 +9220,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "30631289918",
@@ -9239,8 +9239,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "accd616872aabef8",
-     "price": 0.21,
-     "priceEur": 0.19
+     "price": 0.25,
+     "priceEur": 0.23
     },
     {
      "id": "30631287886",
@@ -9353,8 +9353,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "479d373a346ba5d0",
-     "price": 0.09,
-     "priceEur": 0.08
+     "price": 0.1,
+     "priceEur": 0.09
     },
     {
      "id": "30631275312",
@@ -9391,8 +9391,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "74bc6edd86f8f6a7",
-     "price": 0.07,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "30631271480",
@@ -9486,8 +9486,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "5f3a8121fe0c8333",
-     "price": 0.19,
-     "priceEur": 0.17
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "30631261430",
@@ -9505,8 +9505,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "9ab734fcd75562bc",
-     "price": 0.8,
-     "priceEur": 0.74
+     "price": 0.86,
+     "priceEur": 0.79
     },
     {
      "id": "30631259901",
@@ -9581,8 +9581,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d4f3f30ca7714411",
-     "price": 4.1,
-     "priceEur": 3.77
+     "price": 4.25,
+     "priceEur": 3.92
     },
     {
      "id": "30600354317",
@@ -9600,8 +9600,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c01a0974ece1ebe7",
-     "price": 0.2,
-     "priceEur": 0.18
+     "price": 0.21,
+     "priceEur": 0.19
     },
     {
      "id": "30600347307",
@@ -9676,8 +9676,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "043742908d6f5a19",
-     "price": 3.49,
-     "priceEur": 3.21
+     "price": 3.47,
+     "priceEur": 3.2
     },
     {
      "id": "30600312802",
@@ -9714,8 +9714,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "73b29810324f7ccb",
-     "price": 0.78,
-     "priceEur": 0.72
+     "price": 0.77,
+     "priceEur": 0.71
     },
     {
      "id": "30600230053",
@@ -9771,8 +9771,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "e3c5eaae3a9bbb37",
-     "price": 0.2,
-     "priceEur": 0.18
+     "price": 0.21,
+     "priceEur": 0.19
     },
     {
      "id": "30600226408",
@@ -9790,8 +9790,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "accd616872aabef8",
-     "price": 0.21,
-     "priceEur": 0.19
+     "price": 0.25,
+     "priceEur": 0.23
     },
     {
      "id": "30600224925",
@@ -9904,8 +9904,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "e3c5eaae3a9bbb37",
-     "price": 0.2,
-     "priceEur": 0.18
+     "price": 0.21,
+     "priceEur": 0.19
     },
     {
      "id": "30600215762",
@@ -9923,8 +9923,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "30600209517",
@@ -9961,8 +9961,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "30600207164",
@@ -9999,8 +9999,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "8f31abbc7ccad13c",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "30600204765",
@@ -10037,8 +10037,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "accd616872aabef8",
-     "price": 0.21,
-     "priceEur": 0.19
+     "price": 0.25,
+     "priceEur": 0.23
     },
     {
      "id": "30600201739",
@@ -10056,8 +10056,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "99b585b7c288b655",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "30600200264",
@@ -10284,8 +10284,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "9ab734fcd75562bc",
-     "price": 0.8,
-     "priceEur": 0.74
+     "price": 0.86,
+     "priceEur": 0.79
     },
     {
      "id": "30600169500",
@@ -10341,8 +10341,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "8f31abbc7ccad13c",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.12,
+     "priceEur": 0.11
     },
     {
      "id": "30600164306",
@@ -10398,8 +10398,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "99b585b7c288b655",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "30600159866",
@@ -10436,8 +10436,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "30600156816",
@@ -10455,8 +10455,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "e1a8c664eaaaae72",
-     "price": 0.83,
-     "priceEur": 0.76
+     "price": 0.86,
+     "priceEur": 0.79
     },
     {
      "id": "30600154854",
@@ -10474,8 +10474,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "b8fed53a9eb43fbb",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "29560944084",
@@ -10531,8 +10531,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "fb93950fd963948a",
-     "price": 0.28,
-     "priceEur": 0.26
+     "price": 0.29,
+     "priceEur": 0.27
     },
     {
      "id": "27269594210",
@@ -10550,8 +10550,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "1787d15b58e60318",
-     "price": 0.67,
-     "priceEur": 0.62
+     "price": 0.32,
+     "priceEur": 0.29
     },
     {
      "id": "26390742273",
@@ -10569,8 +10569,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "67fefe56a873c82b",
-     "price": 0.47,
-     "priceEur": 0.43
+     "price": 0.48,
+     "priceEur": 0.44
     },
     {
      "id": "26301112685",
@@ -10588,8 +10588,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4514f8f46744d872",
-     "price": 0.76,
-     "priceEur": 0.7
+     "price": 0.8,
+     "priceEur": 0.74
     },
     {
      "id": "25242819643",
@@ -10702,8 +10702,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f70068ce45c6fda2",
-     "price": 0.53,
-     "priceEur": 0.49
+     "price": 0.55,
+     "priceEur": 0.51
     },
     {
      "id": "23452671732",
@@ -10778,8 +10778,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4387e9ff486e958f",
-     "price": 80.59,
-     "priceEur": 74.07
+     "price": 80.22,
+     "priceEur": 73.9
     },
     {
      "id": "23415516076",
@@ -10835,7 +10835,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e3e952a88a1dd939",
-     "price": 0.2,
+     "price": 0.19,
      "priceEur": 0.18
     },
     {
@@ -10855,7 +10855,7 @@
      "souvenir": false,
      "image": "76fa1ab83996f525",
      "price": 0.57,
-     "priceEur": 0.52
+     "priceEur": 0.53
     },
     {
      "id": "23412260068",
@@ -10949,8 +10949,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "48d20c1f4a7292c4",
-     "price": 3.75,
-     "priceEur": 3.45
+     "price": 4.08,
+     "priceEur": 3.76
     },
     {
      "id": "23376103910",
@@ -11025,8 +11025,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "9641386a807601cd",
-     "price": 0.82,
-     "priceEur": 0.75
+     "price": 0.77,
+     "priceEur": 0.71
     },
     {
      "id": "20902113868",
@@ -11044,8 +11044,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5ced99681ea949a5",
-     "price": 0.23,
-     "priceEur": 0.21
+     "price": 0.2,
+     "priceEur": 0.18
     },
     {
      "id": "20774035561",
@@ -11063,8 +11063,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "6ee50379e23bc523",
-     "price": 8.39,
-     "priceEur": 7.71
+     "price": 8.34,
+     "priceEur": 7.68
     },
     {
      "id": "20738642419",
@@ -11083,7 +11083,7 @@
      "souvenir": false,
      "image": "7d7e7b51bd123f22",
      "price": 23.62,
-     "priceEur": 21.71
+     "priceEur": 21.76
     },
     {
      "id": "20506565547",
@@ -11139,8 +11139,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "58adc9c5cdd2b7a5",
-     "price": 0.85,
-     "priceEur": 0.78
+     "price": 0.86,
+     "priceEur": 0.79
     },
     {
      "id": "20224034951",
@@ -11177,8 +11177,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "58adc9c5cdd2b7a5",
-     "price": 0.85,
-     "priceEur": 0.78
+     "price": 0.86,
+     "priceEur": 0.79
     },
     {
      "id": "20224032838",
@@ -11234,8 +11234,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "673fab09a26f3e41",
-     "price": 0.42,
-     "priceEur": 0.39
+     "price": 0.41,
+     "priceEur": 0.38
     },
     {
      "id": "20224012851",
@@ -11254,7 +11254,7 @@
      "souvenir": false,
      "image": "5b98c32cbfb49c00",
      "price": 0.82,
-     "priceEur": 0.75
+     "priceEur": 0.76
     },
     {
      "id": "20177111431",
@@ -11291,8 +11291,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "150d1e688a6f8add",
-     "price": 1.58,
-     "priceEur": 1.45
+     "price": 1.55,
+     "priceEur": 1.43
     },
     {
      "id": "20177106579",
@@ -11330,7 +11330,7 @@
      "souvenir": false,
      "image": "5b98c32cbfb49c00",
      "price": 0.82,
-     "priceEur": 0.75
+     "priceEur": 0.76
     },
     {
      "id": "20044127361",
@@ -11348,8 +11348,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f926fef21658babd",
-     "price": 0.85,
-     "priceEur": 0.78
+     "price": 0.8,
+     "priceEur": 0.74
     },
     {
      "id": "18581745257",
@@ -11367,8 +11367,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "ee2cca0908cc2c5d",
-     "price": 74.19,
-     "priceEur": 68.19
+     "price": 75.35,
+     "priceEur": 69.42
     },
     {
      "id": "18019442273",
@@ -11405,8 +11405,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f9af62abbf6246f0",
-     "price": 1.9,
-     "priceEur": 1.75
+     "price": 2.11,
+     "priceEur": 1.94
     },
     {
      "id": "17492766260",
@@ -11443,8 +11443,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "754c7d4e746cb1c9",
-     "price": 1.77,
-     "priceEur": 1.63
+     "price": 1.78,
+     "priceEur": 1.64
     },
     {
      "id": "17203180312",
@@ -11463,7 +11463,7 @@
      "souvenir": false,
      "image": "87de27de56aa1ffd",
      "price": 2.47,
-     "priceEur": 2.27
+     "priceEur": 2.28
     },
     {
      "id": "17203180290",
@@ -11482,7 +11482,7 @@
      "souvenir": false,
      "image": "20e89d1a87940ee9",
      "price": 3.49,
-     "priceEur": 3.21
+     "priceEur": 3.22
     },
     {
      "id": "17203173797",
@@ -11500,8 +11500,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f9af62abbf6246f0",
-     "price": 3.29,
-     "priceEur": 3.02
+     "price": 2.01,
+     "priceEur": 1.85
     },
     {
      "id": "17203173785",
@@ -11539,7 +11539,7 @@
      "souvenir": false,
      "image": "1036ad94323ecf78",
      "price": 2.05,
-     "priceEur": 1.88
+     "priceEur": 1.89
     },
     {
      "id": "17203173771",
@@ -11672,7 +11672,7 @@
      "souvenir": false,
      "image": "78058982ca5f636d",
      "price": 3.09,
-     "priceEur": 2.84
+     "priceEur": 2.85
     },
     {
      "id": "15179119734",
@@ -11710,7 +11710,7 @@
      "souvenir": false,
      "image": "df1c52c136c28a14",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "14657367734",
@@ -11728,8 +11728,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "39903f634a0d6a00",
-     "price": 0.22,
-     "priceEur": 0.2
+     "price": 0.18,
+     "priceEur": 0.17
     },
     {
      "id": "14550552743",
@@ -11766,8 +11766,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "bc368ee4a199bf02",
-     "price": 0.21,
-     "priceEur": 0.19
+     "price": 0.2,
+     "priceEur": 0.18
     },
     {
      "id": "14536697180",
@@ -11804,8 +11804,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e8f3a97ff3880e3a",
-     "price": 0.75,
-     "priceEur": 0.69
+     "price": 0.76,
+     "priceEur": 0.7
     },
     {
      "id": "14421817436",
@@ -11823,8 +11823,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "396174c454afffeb",
-     "price": 0.26,
-     "priceEur": 0.24
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "14293785255",
@@ -11842,8 +11842,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "0fc8e631887e7af7",
-     "price": 213.17,
-     "priceEur": 195.93
+     "price": 221.83,
+     "priceEur": 204.36
     },
     {
      "id": "14260925500",
@@ -11861,8 +11861,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "ff524ccbef2ccae3",
-     "price": 4.74,
-     "priceEur": 4.36
+     "price": 4.44,
+     "priceEur": 4.09
     },
     {
      "id": "12086999490",
@@ -11880,8 +11880,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "245aedc42d5139c1",
-     "price": 0.18,
-     "priceEur": 0.17
+     "price": 0.21,
+     "priceEur": 0.19
     },
     {
      "id": "7775277673",
@@ -12041,8 +12041,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "5d21c7802f78f2f8",
-     "price": 745.64,
-     "priceEur": 685.33
+     "price": 725.64,
+     "priceEur": 668.48
     },
     {
      "id": "54652600604",
@@ -12060,8 +12060,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e332c6491b0ea7c3",
-     "price": 212.73,
-     "priceEur": 195.52
+     "price": 194.72,
+     "priceEur": 179.38
     },
     {
      "id": "54646795485",
@@ -12079,8 +12079,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "936c027a0b14b04a",
-     "price": 152.99,
-     "priceEur": 140.62
+     "price": 154.34,
+     "priceEur": 142.18
     },
     {
      "id": "54646249434",
@@ -12099,7 +12099,7 @@
      "souvenir": false,
      "image": "f3cd38a56e050b74",
      "price": 4700,
-     "priceEur": 4319.85
+     "priceEur": 4329.8
     },
     {
      "id": "54645686114",
@@ -12117,8 +12117,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7006d1bbd236fb0e",
-     "price": 2572.78,
-     "priceEur": 2364.69
+     "price": 2550,
+     "priceEur": 2349.15
     },
     {
      "id": "54645651241",
@@ -12136,8 +12136,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "21df0436775f5bf3",
-     "price": 1800,
-     "priceEur": 1654.41
+     "price": 1750,
+     "priceEur": 1612.16
     },
     {
      "id": "54540120398",
@@ -12155,8 +12155,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "9df89f546b428578",
-     "price": 920,
-     "priceEur": 845.59
+     "price": 942,
+     "priceEur": 867.8
     },
     {
      "id": "54404899739",
@@ -12174,8 +12174,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "e1565fd7274facf9",
-     "price": 105.26,
-     "priceEur": 96.75
+     "price": 110,
+     "priceEur": 101.34
     },
     {
      "id": "54402967595",
@@ -12193,8 +12193,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "aa9f883630d70956",
-     "price": 144.9,
-     "priceEur": 133.18
+     "price": 137,
+     "priceEur": 126.21
     },
     {
      "id": "54321651229",
@@ -12212,8 +12212,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1d8e120937e1a7aa",
-     "price": 670,
-     "priceEur": 615.81
+     "price": 670.82,
+     "priceEur": 617.98
     },
     {
      "id": "54238061020",
@@ -12231,8 +12231,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "dde2b9fe7d8475a3",
-     "price": 1968,
-     "priceEur": 1808.82
+     "price": 2000,
+     "priceEur": 1842.47
     },
     {
      "id": "54225011935",
@@ -12251,7 +12251,7 @@
      "souvenir": false,
      "image": "e79e7fe1f7cae3dc",
      "price": 5850,
-     "priceEur": 5376.84
+     "priceEur": 5389.22
     },
     {
      "id": "54202012931",
@@ -12270,7 +12270,7 @@
      "souvenir": false,
      "image": "bcb37e5e0a73dfb7",
      "price": 1916.05,
-     "priceEur": 1761.08
+     "priceEur": 1765.13
     },
     {
      "id": "54754538193",
@@ -12288,8 +12288,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "229e9704d5268232",
-     "price": 118.36,
-     "priceEur": 108.79
+     "price": 115.1,
+     "priceEur": 106.03
     },
     {
      "id": "54097884623",
@@ -12307,8 +12307,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4c9dfaa61feacc8c",
-     "price": 1225,
-     "priceEur": 1125.92
+     "price": 1212.99,
+     "priceEur": 1117.45
     },
     {
      "id": "54060396265",
@@ -12327,7 +12327,7 @@
      "souvenir": false,
      "image": "d10d39e21b18ffe6",
      "price": 1908.01,
-     "priceEur": 1753.69
+     "priceEur": 1757.72
     },
     {
      "id": "54046016489",
@@ -12346,7 +12346,7 @@
      "souvenir": false,
      "image": "e77a9d4287a1c9e6",
      "price": 400.83,
-     "priceEur": 368.41
+     "priceEur": 369.26
     },
     {
      "id": "53944185182",
@@ -12364,8 +12364,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "0f0b613a4c0cd345",
-     "price": 10.01,
-     "priceEur": 9.2
+     "price": 9.71,
+     "priceEur": 8.95
     },
     {
      "id": "53741176135",
@@ -12383,8 +12383,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7cd409bd06a4b045",
-     "price": 507.44,
-     "priceEur": 466.4
+     "price": 507.45,
+     "priceEur": 467.48
     },
     {
      "id": "53733431599",
@@ -12402,8 +12402,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7ecdddc22c7bfa6c",
-     "price": 5752.39,
-     "priceEur": 5287.12
+     "price": 5679.48,
+     "priceEur": 5232.13
     },
     {
      "id": "53275915834",
@@ -12421,8 +12421,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "fdc679fabd5fa3e6",
-     "price": 610.55,
-     "priceEur": 561.17
+     "price": 615.94,
+     "priceEur": 567.43
     },
     {
      "id": "53028902310",
@@ -12440,8 +12440,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d672717173876dbe",
-     "price": 126.53,
-     "priceEur": 116.3
+     "price": 127.79,
+     "priceEur": 117.72
     },
     {
      "id": "53020027539",
@@ -12459,8 +12459,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "0fc8e631887e7af7",
-     "price": 576.69,
-     "priceEur": 530.05
+     "price": 561.09,
+     "priceEur": 516.9
     },
     {
      "id": "53012889002",
@@ -12478,8 +12478,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "dacc3a53517a146d",
-     "price": 135.25,
-     "priceEur": 124.31
+     "price": 140.12,
+     "priceEur": 129.08
     },
     {
      "id": "53012420576",
@@ -12497,8 +12497,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f96768a5f8d914f2",
-     "price": 354.9,
-     "priceEur": 326.19
+     "price": 347.5,
+     "priceEur": 320.13
     },
     {
      "id": "52855043588",
@@ -12516,8 +12516,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "0d557f9e1b49788c",
-     "price": 94.9,
-     "priceEur": 87.22
+     "price": 95,
+     "priceEur": 87.52
     },
     {
      "id": "52854086964",
@@ -12535,8 +12535,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5b1bb3c91962a077",
-     "price": 999.49,
-     "priceEur": 918.65
+     "price": 1007.17,
+     "priceEur": 927.84
     },
     {
      "id": "52793190483",
@@ -12554,8 +12554,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "12203327492be914",
-     "price": 20.88,
-     "priceEur": 19.19
+     "price": 21.13,
+     "priceEur": 19.47
     },
     {
      "id": "52691587654",
@@ -12573,8 +12573,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "befbfd8adf4d33cc",
-     "price": 500,
-     "priceEur": 459.56
+     "price": 493.21,
+     "priceEur": 454.36
     },
     {
      "id": "52691586648",
@@ -12593,7 +12593,7 @@
      "souvenir": false,
      "image": "3e8b9472027dc126",
      "price": 600,
-     "priceEur": 551.47
+     "priceEur": 552.74
     },
     {
      "id": "50753110304",
@@ -12611,8 +12611,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4afdac42ad50caf9",
-     "price": 468.46,
-     "priceEur": 430.57
+     "price": 468.45,
+     "priceEur": 431.55
     },
     {
      "id": "50701596278",
@@ -12631,7 +12631,7 @@
      "souvenir": false,
      "image": "4e7b6a22f3154e40",
      "price": 605.23,
-     "priceEur": 556.28
+     "priceEur": 557.56
     },
     {
      "id": "50176761956",
@@ -12649,8 +12649,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6ad16e80857edaa9",
-     "price": 1.16,
-     "priceEur": 1.07
+     "price": 1.17,
+     "priceEur": 1.08
     },
     {
      "id": "49973129912",
@@ -12668,8 +12668,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "832d8d4a274614b8",
-     "price": 5949.41,
-     "priceEur": 5468.21
+     "price": 5918.35,
+     "priceEur": 5452.19
     },
     {
      "id": "49922032047",
@@ -12687,8 +12687,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6921370c906ae6f7",
-     "price": 190.67,
-     "priceEur": 175.25
+     "price": 190.54,
+     "priceEur": 175.53
     },
     {
      "id": "49602687745",
@@ -12707,7 +12707,7 @@
      "souvenir": false,
      "image": "232d1705524a7862",
      "price": 112.98,
-     "priceEur": 103.84
+     "priceEur": 104.08
     },
     {
      "id": "48176198164",
@@ -12725,8 +12725,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "946bc7f023357f26",
-     "price": 100.47,
-     "priceEur": 92.34
+     "price": 102.53,
+     "priceEur": 94.45
     },
     {
      "id": "46938646626",
@@ -12745,7 +12745,7 @@
      "souvenir": false,
      "image": "8f3e16f47c034534",
      "price": 4315.37,
-     "priceEur": 3966.33
+     "priceEur": 3975.47
     },
     {
      "id": "46915593508",
@@ -12764,7 +12764,7 @@
      "souvenir": false,
      "image": "8f8d7dc8c5fdba22",
      "price": 875.81,
-     "priceEur": 804.97
+     "priceEur": 806.83
     },
     {
      "id": "46676632859",
@@ -12782,8 +12782,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "17ecf09f07e2bcc2",
-     "price": 103.7,
-     "priceEur": 95.31
+     "price": 103.54,
+     "priceEur": 95.38
     },
     {
      "id": "46667688808",
@@ -12801,8 +12801,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c6f27757103ad729",
-     "price": 1325,
-     "priceEur": 1217.83
+     "price": 1324,
+     "priceEur": 1219.71
     },
     {
      "id": "46401928683",
@@ -12839,8 +12839,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6b4d2122a65cf6ca",
-     "price": 50.38,
-     "priceEur": 46.31
+     "price": 51.67,
+     "priceEur": 47.6
     },
     {
      "id": "44155112984",
@@ -12858,8 +12858,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "13c687dcb3706a9e",
-     "price": 650.46,
-     "priceEur": 597.85
+     "price": 661.15,
+     "priceEur": 609.07
     },
     {
      "id": "43981133575",
@@ -12877,8 +12877,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "6bebf4da3b247ba8",
-     "price": 707.48,
-     "priceEur": 650.26
+     "price": 730,
+     "priceEur": 672.5
     },
     {
      "id": "42657088883",
@@ -12896,8 +12896,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "0897eb525b31b191",
-     "price": 178.03,
-     "priceEur": 163.63
+     "price": 175.96,
+     "priceEur": 162.1
     },
     {
      "id": "42632091257",
@@ -12915,8 +12915,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4d0c6f64e7e59636",
-     "price": 1200,
-     "priceEur": 1102.94
+     "price": 1251.19,
+     "priceEur": 1152.64
     },
     {
      "id": "41570395937",
@@ -12935,7 +12935,7 @@
      "souvenir": false,
      "image": "8a8a28e180c83454",
      "price": 120.66,
-     "priceEur": 110.9
+     "priceEur": 111.16
     },
     {
      "id": "41418000682",
@@ -12953,8 +12953,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "cf1c73b271a565d4",
-     "price": 235.4,
-     "priceEur": 216.36
+     "price": 240,
+     "priceEur": 221.1
     },
     {
      "id": "41417637044",
@@ -12972,8 +12972,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "cf57bfdadf601078",
-     "price": 70.27,
-     "priceEur": 64.59
+     "price": 69.5,
+     "priceEur": 64.03
     },
     {
      "id": "40963654245",
@@ -12991,8 +12991,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e7558176daa04a8c",
-     "price": 26.37,
-     "priceEur": 24.24
+     "price": 26.76,
+     "priceEur": 24.65
     },
     {
      "id": "40825842533",
@@ -13010,8 +13010,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "043742908d6f5a19",
-     "price": 3.49,
-     "priceEur": 3.21
+     "price": 3.47,
+     "priceEur": 3.2
     },
     {
      "id": "40154821401",
@@ -13029,8 +13029,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "8db44d52842ef859",
-     "price": 26.64,
-     "priceEur": 24.49
+     "price": 26.84,
+     "priceEur": 24.73
     },
     {
      "id": "40154821395",
@@ -13068,7 +13068,7 @@
      "souvenir": false,
      "image": "bfe95983b6d37239",
      "price": 8385.63,
-     "priceEur": 7707.38
+     "priceEur": 7725.13
     },
     {
      "id": "37272535041",
@@ -13086,8 +13086,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c9ea79c2c6d441b3",
-     "price": 4.96,
-     "priceEur": 4.56
+     "price": 5.09,
+     "priceEur": 4.69
     },
     {
      "id": "36741404107",
@@ -13124,8 +13124,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5248fb9aa4e0d89a",
-     "price": 119.03,
-     "priceEur": 109.4
+     "price": 119,
+     "priceEur": 109.63
     },
     {
      "id": "36642348133",
@@ -13162,8 +13162,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "53c809d1cd610461",
-     "price": 43.9,
-     "priceEur": 40.35
+     "price": 42.89,
+     "priceEur": 39.51
     },
     {
      "id": "35722500083",
@@ -13200,7 +13200,7 @@
      "statTrak": true,
      "souvenir": false,
      "image": "f3d17a50a811a424",
-     "price": 13.37,
+     "price": 13.34,
      "priceEur": 12.29
     },
     {
@@ -13219,8 +13219,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5dc10fef6463a241",
-     "price": 3.02,
-     "priceEur": 2.78
+     "price": 3.03,
+     "priceEur": 2.79
     },
     {
      "id": "35504618073",
@@ -13238,8 +13238,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "8a8a28e180c83454",
-     "price": 85.76,
-     "priceEur": 78.82
+     "price": 86.31,
+     "priceEur": 79.51
     }
    ]
   },
@@ -13248,7 +13248,7 @@
    "steamid": "76561198074762801",
    "team": "Falcons",
    "status": "public",
-   "updated": "09/12/2026",
+   "updated": "10/12/2026",
    "items": [
     {
      "id": "54409703529",
@@ -13267,7 +13267,7 @@
      "souvenir": false,
      "image": "e79e7fe1f7cae3dc",
      "price": 5850,
-     "priceEur": 5376.84
+     "priceEur": 5389.22
     },
     {
      "id": "54402304532",
@@ -13285,8 +13285,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "0ba0742cffe1c64a",
-     "price": 232,
-     "priceEur": 213.24
+     "price": 233.08,
+     "priceEur": 214.72
     },
     {
      "id": "54365526917",
@@ -13304,8 +13304,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "62001eb913750afc",
-     "price": 1671.01,
-     "priceEur": 1535.85
+     "price": 1700,
+     "priceEur": 1566.1
     },
     {
      "id": "54017687964",
@@ -13323,8 +13323,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "aad4bc8e2f277065",
-     "price": 11401,
-     "priceEur": 10478.86
+     "price": 11092.7,
+     "priceEur": 10218.98
     },
     {
      "id": "53969002027",
@@ -13343,7 +13343,7 @@
      "souvenir": false,
      "image": "0c5414c32a95de2f",
      "price": 4991.08,
-     "priceEur": 4587.39
+     "priceEur": 4597.95
     },
     {
      "id": "53911789885",
@@ -13361,8 +13361,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "12203327492be914",
-     "price": 46.94,
-     "priceEur": 43.14
+     "price": 46.75,
+     "priceEur": 43.07
     },
     {
      "id": "53485644727",
@@ -13399,8 +13399,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ff235be1f4eb1512",
-     "price": 225,
-     "priceEur": 206.8
+     "price": 224.47,
+     "priceEur": 206.79
     },
     {
      "id": "53419434826",
@@ -13419,7 +13419,7 @@
      "souvenir": false,
      "image": "c995ee54b087510b",
      "price": 15.05,
-     "priceEur": 13.83
+     "priceEur": 13.86
     },
     {
      "id": "53362801287",
@@ -13437,8 +13437,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "13c687dcb3706a9e",
-     "price": 650.46,
-     "priceEur": 597.85
+     "price": 661.15,
+     "priceEur": 609.07
     },
     {
      "id": "53362801286",
@@ -13475,8 +13475,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d816dfec30a10a2a",
-     "price": 8052.36,
-     "priceEur": 7401.07
+     "price": 8993.21,
+     "priceEur": 8284.85
     },
     {
      "id": "52847892342",
@@ -13494,8 +13494,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d32500e626ed7546",
-     "price": 389,
-     "priceEur": 357.54
+     "price": 384.89,
+     "priceEur": 354.57
     },
     {
      "id": "52681260613",
@@ -13513,8 +13513,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4d0c6f64e7e59636",
-     "price": 1200,
-     "priceEur": 1102.94
+     "price": 1251.19,
+     "priceEur": 1152.64
     },
     {
      "id": "52681244960",
@@ -13532,8 +13532,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "bd5d4e8c44009ff7",
-     "price": 3.43,
-     "priceEur": 3.15
+     "price": 3.39,
+     "priceEur": 3.12
     },
     {
      "id": "52680378426",
@@ -13552,7 +13552,7 @@
      "souvenir": false,
      "image": "c3adf5580eef1428",
      "price": 31.77,
-     "priceEur": 29.2
+     "priceEur": 29.27
     },
     {
      "id": "52324450901",
@@ -13570,8 +13570,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "d550af86c36a056a",
-     "price": 60.72,
-     "priceEur": 55.81
+     "price": 58.73,
+     "priceEur": 54.1
     },
     {
      "id": "51838213163",
@@ -13589,8 +13589,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7cd409bd06a4b045",
-     "price": 507.44,
-     "priceEur": 466.4
+     "price": 507.45,
+     "priceEur": 467.48
     },
     {
      "id": "51665711802",
@@ -13608,8 +13608,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "106e1388ddb1b85b",
-     "price": 826.76,
-     "priceEur": 759.89
+     "price": 820,
+     "priceEur": 755.41
     },
     {
      "id": "51158737006",
@@ -13627,8 +13627,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "83d93ab0bfd7c415",
-     "price": 0.34,
-     "priceEur": 0.31
+     "price": 0.33,
+     "priceEur": 0.3
     },
     {
      "id": "50654735243",
@@ -13647,7 +13647,7 @@
      "souvenir": false,
      "image": "0ad7e7fec0e67943",
      "price": 7.6,
-     "priceEur": 6.99
+     "priceEur": 7
     },
     {
      "id": "50654667570",
@@ -13665,8 +13665,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "fd840e1c7e193ce8",
-     "price": 25.23,
-     "priceEur": 23.19
+     "price": 24.56,
+     "priceEur": 22.63
     },
     {
      "id": "50654599005",
@@ -13684,7 +13684,7 @@
      "statTrak": false,
      "souvenir": false,
      "image": "fd840e1c7e193ce8",
-     "price": 10.47,
+     "price": 10.44,
      "priceEur": 9.62
     },
     {
@@ -13703,8 +13703,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "96a67d2f4913f2a7",
-     "price": 75.19,
-     "priceEur": 69.11
+     "price": 73.55,
+     "priceEur": 67.76
     },
     {
      "id": "50277863988",
@@ -13722,8 +13722,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "a29de50856faf034",
-     "price": 39.01,
-     "priceEur": 35.85
+     "price": 38.78,
+     "priceEur": 35.73
     },
     {
      "id": "49818350990",
@@ -13741,8 +13741,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5c26a3a4e20072d3",
-     "price": 0.13,
-     "priceEur": 0.12
+     "price": 0.11,
+     "priceEur": 0.1
     },
     {
      "id": "49557109142",
@@ -13760,8 +13760,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6ada61862ad28ba1",
-     "price": 1291.35,
-     "priceEur": 1186.9
+     "price": 1282.13,
+     "priceEur": 1181.14
     },
     {
      "id": "49408860512",
@@ -13780,7 +13780,7 @@
      "souvenir": false,
      "image": "0c7f1c179517c3ec",
      "price": 5870,
-     "priceEur": 5395.22
+     "priceEur": 5407.65
     },
     {
      "id": "49264743600",
@@ -13798,8 +13798,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "faef662ea435a87b",
-     "price": 168,
-     "priceEur": 154.41
+     "price": 167.07,
+     "priceEur": 153.91
     },
     {
      "id": "48947361032",
@@ -13817,8 +13817,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d816dfec30a10a2a",
-     "price": 8052.36,
-     "priceEur": 7401.07
+     "price": 8993.21,
+     "priceEur": 8284.85
     },
     {
      "id": "48844180256",
@@ -13837,7 +13837,7 @@
      "souvenir": false,
      "image": "0f0b613a4c0cd345",
      "price": 28.94,
-     "priceEur": 26.6
+     "priceEur": 26.66
     },
     {
      "id": "48778931559",
@@ -13855,8 +13855,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "87366726f70ab121",
-     "price": 520,
-     "priceEur": 477.94
+     "price": 517.87,
+     "priceEur": 477.08
     },
     {
      "id": "48775225991",
@@ -13874,8 +13874,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "b69638b94a78e884",
-     "price": 260,
-     "priceEur": 238.97
+     "price": 262.8,
+     "priceEur": 242.1
     },
     {
      "id": "48153083732",
@@ -13893,8 +13893,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ddaacd0f7c144907",
-     "price": 386,
-     "priceEur": 354.78
+     "price": 390.23,
+     "priceEur": 359.49
     },
     {
      "id": "47779437044",
@@ -13912,8 +13912,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ce3a6915d5a12f92",
-     "price": 31.78,
-     "priceEur": 29.21
+     "price": 31.85,
+     "priceEur": 29.34
     },
     {
      "id": "47765352684",
@@ -13931,8 +13931,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "b803ab3245b50474",
-     "price": 0.23,
-     "priceEur": 0.21
+     "price": 0.22,
+     "priceEur": 0.2
     },
     {
      "id": "47765345765",
@@ -13950,8 +13950,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d46c9c0278cd54a0",
-     "price": 0.26,
-     "priceEur": 0.24
+     "price": 0.28,
+     "priceEur": 0.26
     },
     {
      "id": "47765339952",
@@ -13988,8 +13988,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "bc368ee4a199bf02",
-     "price": 0.21,
-     "priceEur": 0.19
+     "price": 0.2,
+     "priceEur": 0.18
     },
     {
      "id": "47764828493",
@@ -14026,8 +14026,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "de637f5120166084",
-     "price": 0.89,
-     "priceEur": 0.82
+     "price": 0.87,
+     "priceEur": 0.8
     },
     {
      "id": "47764820685",
@@ -14083,8 +14083,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "87d160924027aadf",
-     "price": 0.2,
-     "priceEur": 0.18
+     "price": 0.18,
+     "priceEur": 0.17
     },
     {
      "id": "47764802628",
@@ -14121,8 +14121,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7113313ab3692b87",
-     "price": 0.39,
-     "priceEur": 0.36
+     "price": 0.26,
+     "priceEur": 0.24
     },
     {
      "id": "47743515935",
@@ -14140,8 +14140,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "b803ab3245b50474",
-     "price": 0.23,
-     "priceEur": 0.21
+     "price": 0.22,
+     "priceEur": 0.2
     },
     {
      "id": "47743510307",
@@ -14217,7 +14217,7 @@
      "souvenir": false,
      "image": "9cc20fe2b5628d9f",
      "price": 13,
-     "priceEur": 11.95
+     "priceEur": 11.98
     },
     {
      "id": "46706309736",
@@ -14235,8 +14235,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6947e1d0a9c6af54",
-     "price": 1295,
-     "priceEur": 1190.26
+     "price": 1304.07,
+     "priceEur": 1201.35
     },
     {
      "id": "46039065307",
@@ -14254,8 +14254,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c6f27757103ad729",
-     "price": 1325,
-     "priceEur": 1217.83
+     "price": 1324,
+     "priceEur": 1219.71
     },
     {
      "id": "44463197134",
@@ -14330,8 +14330,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "62d0d95b418ae5ba",
-     "price": 0.35,
-     "priceEur": 0.32
+     "price": 0.3,
+     "priceEur": 0.28
     },
     {
      "id": "44463181703",
@@ -14349,8 +14349,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "f484070630253416",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.05,
+     "priceEur": 0.05
     },
     {
      "id": "44463179172",
@@ -14388,7 +14388,7 @@
      "souvenir": false,
      "image": "6fef031e3eabf869",
      "price": 115.99,
-     "priceEur": 106.61
+     "priceEur": 106.85
     },
     {
      "id": "44353610028",
@@ -14406,8 +14406,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "62d0d95b418ae5ba",
-     "price": 0.35,
-     "priceEur": 0.32
+     "price": 0.3,
+     "priceEur": 0.28
     },
     {
      "id": "43673364935",
@@ -14425,8 +14425,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "2ff2f14d87065b84",
-     "price": 3179.27,
-     "priceEur": 2922.12
+     "price": 3156.58,
+     "priceEur": 2907.95
     },
     {
      "id": "43287757702",
@@ -14445,7 +14445,7 @@
      "souvenir": true,
      "image": "bfe95983b6d37239",
      "price": 10936.36,
-     "priceEur": 10051.8
+     "priceEur": 10074.95
     },
     {
      "id": "41918635414",
@@ -14463,8 +14463,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "722f0d9133376ab2",
-     "price": 1625,
-     "priceEur": 1493.57
+     "price": 1616.08,
+     "priceEur": 1488.79
     },
     {
      "id": "41098850435",
@@ -14482,8 +14482,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f28684d60a72c6e2",
-     "price": 1100,
-     "priceEur": 1011.03
+     "price": 1135.36,
+     "priceEur": 1045.93
     },
     {
      "id": "41035047477",
@@ -14501,8 +14501,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ef5ace273d81669b",
-     "price": 959.99,
-     "priceEur": 882.34
+     "price": 960,
+     "priceEur": 884.39
     },
     {
      "id": "40784058094",
@@ -14520,7 +14520,7 @@
      "statTrak": false,
      "souvenir": true,
      "image": "c23bad595cbcd496",
-     "price": 0.2,
+     "price": 0.19,
      "priceEur": 0.18
     },
     {
@@ -14558,8 +14558,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "5afea9c290a93a9e",
-     "price": 0.06,
-     "priceEur": 0.06
+     "price": 0.08,
+     "priceEur": 0.07
     },
     {
      "id": "39970497622",
@@ -14577,8 +14577,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ee23751232d343a8",
-     "price": 1.76,
-     "priceEur": 1.62
+     "price": 1.75,
+     "priceEur": 1.61
     },
     {
      "id": "39945557836",
@@ -14596,8 +14596,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "8f06b2da0ea00a4d",
-     "price": 276.71,
-     "priceEur": 254.33
+     "price": 292.21,
+     "priceEur": 269.19
     },
     {
      "id": "39934659359",
@@ -14616,7 +14616,7 @@
      "souvenir": false,
      "image": "3514cb78ae716b9f",
      "price": 110.98,
-     "priceEur": 102
+     "priceEur": 102.24
     },
     {
      "id": "39934640202",
@@ -14634,8 +14634,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "946bc7f023357f26",
-     "price": 100.47,
-     "priceEur": 92.34
+     "price": 102.53,
+     "priceEur": 94.45
     },
     {
      "id": "39894292290",
@@ -14653,8 +14653,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "fe4ddddc10d325ab",
-     "price": 165,
-     "priceEur": 151.65
+     "price": 157,
+     "priceEur": 144.63
     },
     {
      "id": "39893661277",
@@ -14672,8 +14672,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "a45ab6a555349f46",
-     "price": 12.51,
-     "priceEur": 11.5
+     "price": 13.23,
+     "priceEur": 12.19
     },
     {
      "id": "39411119701",
@@ -14691,8 +14691,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "bd0624edd8ae1c19",
-     "price": 25.31,
-     "priceEur": 23.26
+     "price": 25.4,
+     "priceEur": 23.4
     },
     {
      "id": "37441967534",
@@ -14710,8 +14710,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "26af60b54d506051",
-     "price": 139.05,
-     "priceEur": 127.8
+     "price": 143.77,
+     "priceEur": 132.45
     },
     {
      "id": "37441967518",
@@ -14729,8 +14729,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "0fc8e631887e7af7",
-     "price": 213.17,
-     "priceEur": 195.93
+     "price": 221.83,
+     "priceEur": 204.36
     },
     {
      "id": "37441960137",
@@ -14748,8 +14748,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "3ff704025622fd0e",
-     "price": 26.7,
-     "priceEur": 24.54
+     "price": 26.78,
+     "priceEur": 24.67
     },
     {
      "id": "37340455141",
@@ -14767,8 +14767,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4387e9ff486e958f",
-     "price": 80.59,
-     "priceEur": 74.07
+     "price": 80.22,
+     "priceEur": 73.9
     },
     {
      "id": "36706888730",
@@ -14805,8 +14805,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "5187135c465d7e90",
-     "price": 12.39,
-     "priceEur": 11.39
+     "price": 12.42,
+     "priceEur": 11.44
     },
     {
      "id": "33840164172",
@@ -14824,8 +14824,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "8eedb72f909522fe",
-     "price": 4.89,
-     "priceEur": 4.49
+     "price": 4.79,
+     "priceEur": 4.41
     },
     {
      "id": "33753897051",
@@ -14844,7 +14844,7 @@
      "souvenir": false,
      "image": "d7dd023f2b687b95",
      "price": 1.55,
-     "priceEur": 1.42
+     "priceEur": 1.43
     },
     {
      "id": "30811835689",
@@ -14862,8 +14862,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "cc76b6c31ddd18a4",
-     "price": 0.28,
-     "priceEur": 0.26
+     "price": 0.27,
+     "priceEur": 0.25
     },
     {
      "id": "30811822618",
@@ -14881,8 +14881,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "4215388c4b808b8b",
-     "price": 16.86,
-     "priceEur": 15.5
+     "price": 15.77,
+     "priceEur": 14.53
     },
     {
      "id": "30597131177",
@@ -14900,8 +14900,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "fbb0524cf790f969",
-     "price": 7.23,
-     "priceEur": 6.65
+     "price": 7.59,
+     "priceEur": 6.99
     },
     {
      "id": "30286552760",
@@ -14939,7 +14939,7 @@
      "souvenir": false,
      "image": "86ff8d78c578a014",
      "price": 169.83,
-     "priceEur": 156.09
+     "priceEur": 156.45
     },
     {
      "id": "29147119049",
@@ -14957,8 +14957,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "97bbd2449c3166f5",
-     "price": 0.95,
-     "priceEur": 0.87
+     "price": 0.98,
+     "priceEur": 0.9
     },
     {
      "id": "28930828264",
@@ -14976,8 +14976,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f52e58ff6099b70a",
-     "price": 0.26,
-     "priceEur": 0.24
+     "price": 0.25,
+     "priceEur": 0.23
     },
     {
      "id": "28846013787",
@@ -15033,8 +15033,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "5c69aa0586d6496a",
-     "price": 151.43,
-     "priceEur": 139.18
+     "price": 151.32,
+     "priceEur": 139.4
     },
     {
      "id": "27162336573",
@@ -15052,8 +15052,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "ef3cf43298f50b2b",
-     "price": 204.66,
-     "priceEur": 188.11
+     "price": 204.91,
+     "priceEur": 188.77
     },
     {
      "id": "26535495791",
@@ -15071,8 +15071,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "3f06fd50740e9d73",
-     "price": 2.9,
-     "priceEur": 2.67
+     "price": 2.85,
+     "priceEur": 2.63
     },
     {
      "id": "25997807237",
@@ -15090,8 +15090,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c6560b04c8784795",
-     "price": 1.48,
-     "priceEur": 1.36
+     "price": 1.45,
+     "priceEur": 1.34
     },
     {
      "id": "25607082647",
@@ -15109,8 +15109,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "29a5310ba5336ad4",
-     "price": 10.19,
-     "priceEur": 9.37
+     "price": 10.73,
+     "priceEur": 9.88
     },
     {
      "id": "25586648818",
@@ -15128,8 +15128,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7384f5512aed82cb",
-     "price": 70.49,
-     "priceEur": 64.79
+     "price": 73.65,
+     "priceEur": 67.85
     },
     {
      "id": "24405292689",
@@ -16458,8 +16458,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "26904dc30f948ed8",
-     "price": 7.59,
-     "priceEur": 6.98
+     "price": 7.82,
+     "priceEur": 7.2
     },
     {
      "id": "22806106763",
@@ -16477,8 +16477,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "9e398e4a806a85ab",
-     "price": 13.7,
-     "priceEur": 12.59
+     "price": 14.07,
+     "priceEur": 12.96
     },
     {
      "id": "22806105777",
@@ -16496,8 +16496,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7529b97a8857e90a",
-     "price": 16.24,
-     "priceEur": 14.93
+     "price": 16.5,
+     "priceEur": 15.2
     },
     {
      "id": "20646454063",
@@ -16515,8 +16515,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "5b17eab85541505e",
-     "price": 24.31,
-     "priceEur": 22.34
+     "price": 24.43,
+     "priceEur": 22.51
     },
     {
      "id": "19053228404",
@@ -16535,7 +16535,7 @@
      "souvenir": false,
      "image": "3747f124311f9c37",
      "price": 16.92,
-     "priceEur": 15.55
+     "priceEur": 15.59
     },
     {
      "id": "18890412378",
@@ -16554,7 +16554,7 @@
      "souvenir": false,
      "image": "f403f89a4de5b15d",
      "price": 9.79,
-     "priceEur": 9
+     "priceEur": 9.02
     },
     {
      "id": "18572629548",
@@ -16572,8 +16572,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "3ab7d777a23b647c",
-     "price": 278.12,
-     "priceEur": 255.63
+     "price": 284,
+     "priceEur": 261.63
     }
    ]
   },
@@ -16582,7 +16582,7 @@
    "steamid": "76561198041683378",
    "team": "Falcons",
    "status": "public",
-   "updated": "09/12/2026",
+   "updated": "10/12/2026",
    "items": [
     {
      "id": "52275208269",
@@ -16601,7 +16601,7 @@
      "souvenir": false,
      "image": "6588b3498c440d05",
      "price": 54.25,
-     "priceEur": 49.86
+     "priceEur": 49.98
     },
     {
      "id": "51484464446",
@@ -16619,8 +16619,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "032a66c51354150a",
-     "price": 351.22,
-     "priceEur": 322.81
+     "price": 347.26,
+     "priceEur": 319.91
     },
     {
      "id": "51405434846",
@@ -16638,8 +16638,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4aea5ad230057ad9",
-     "price": 176,
-     "priceEur": 161.76
+     "price": 180.02,
+     "priceEur": 165.84
     },
     {
      "id": "51405432159",
@@ -16657,8 +16657,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "3972b7109975c62c",
-     "price": 322.58,
-     "priceEur": 296.49
+     "price": 315.98,
+     "priceEur": 291.09
     },
     {
      "id": "49528937429",
@@ -16677,7 +16677,7 @@
      "souvenir": false,
      "image": "9373e97238c9187d",
      "price": 855.41,
-     "priceEur": 786.22
+     "priceEur": 788.03
     },
     {
      "id": "49528937428",
@@ -16695,8 +16695,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "9d6c01edfc3789d2",
-     "price": 215.99,
-     "priceEur": 198.52
+     "price": 222.07,
+     "priceEur": 204.58
     },
     {
      "id": "49408903503",
@@ -16715,7 +16715,7 @@
      "souvenir": false,
      "image": "0c5414c32a95de2f",
      "price": 4991.08,
-     "priceEur": 4587.39
+     "priceEur": 4597.95
     },
     {
      "id": "44203583873",
@@ -16734,7 +16734,7 @@
      "souvenir": false,
      "image": "f3cd38a56e050b74",
      "price": 4700,
-     "priceEur": 4319.85
+     "priceEur": 4329.8
     },
     {
      "id": "44203583872",
@@ -16753,7 +16753,7 @@
      "souvenir": false,
      "image": "4afdac42ad50caf9",
      "price": 2323.5,
-     "priceEur": 2135.57
+     "priceEur": 2140.49
     },
     {
      "id": "53319262115",
@@ -16771,8 +16771,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d663deecfda5554a",
-     "price": 296.6,
-     "priceEur": 272.61
+     "price": 294.32,
+     "priceEur": 271.14
     },
     {
      "id": "43543848066",
@@ -16790,8 +16790,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "dde2b9fe7d8475a3",
-     "price": 1968,
-     "priceEur": 1808.82
+     "price": 2000,
+     "priceEur": 1842.47
     },
     {
      "id": "41336181036",
@@ -16809,8 +16809,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "b525f5cabcea262b",
-     "price": 5444,
-     "priceEur": 5003.68
+     "price": 5361,
+     "priceEur": 4938.74
     },
     {
      "id": "31964849596",
@@ -16829,7 +16829,7 @@
      "souvenir": false,
      "image": "ca9b03f122767e29",
      "price": 252.51,
-     "priceEur": 232.09
+     "priceEur": 232.62
     },
     {
      "id": "30710543107",
@@ -16848,7 +16848,7 @@
      "souvenir": false,
      "image": "a8f38029574c4d7f",
      "price": 370.08,
-     "priceEur": 340.15
+     "priceEur": 340.93
     },
     {
      "id": "30653673392",
@@ -16866,8 +16866,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "03a0f5dd6c384e95",
-     "price": 0.84,
-     "priceEur": 0.77
+     "price": 0.8,
+     "priceEur": 0.74
     },
     {
      "id": "30653638586",
@@ -16886,7 +16886,7 @@
      "souvenir": false,
      "image": "cf0eba0022a88d30",
      "price": 0.31,
-     "priceEur": 0.28
+     "priceEur": 0.29
     },
     {
      "id": "30653525236",
@@ -16905,7 +16905,7 @@
      "souvenir": false,
      "image": "20b4875e5be399db",
      "price": 2.68,
-     "priceEur": 2.46
+     "priceEur": 2.47
     },
     {
      "id": "30653439356",
@@ -16924,7 +16924,7 @@
      "souvenir": false,
      "image": "1e9ab573c8ccc170",
      "price": 4.39,
-     "priceEur": 4.03
+     "priceEur": 4.04
     },
     {
      "id": "30653413622",
@@ -16943,7 +16943,7 @@
      "souvenir": false,
      "image": "d08120146e37414c",
      "price": 6.8,
-     "priceEur": 6.25
+     "priceEur": 6.26
     },
     {
      "id": "30653349892",
@@ -16961,8 +16961,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "181303ddb868a0f8",
-     "price": 18.86,
-     "priceEur": 17.33
+     "price": 18.98,
+     "priceEur": 17.49
     },
     {
      "id": "30653339339",
@@ -16980,8 +16980,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "48d20c1f4a7292c4",
-     "price": 3.75,
-     "priceEur": 3.45
+     "price": 4.08,
+     "priceEur": 3.76
     },
     {
      "id": "30653292715",
@@ -16999,8 +16999,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6fb9ba91a50468e9",
-     "price": 11.84,
-     "priceEur": 10.88
+     "price": 12.11,
+     "priceEur": 11.16
     },
     {
      "id": "30643736026",
@@ -17018,8 +17018,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "fed20837c85bf199",
-     "price": 85.59,
-     "priceEur": 78.67
+     "price": 87.12,
+     "priceEur": 80.26
     },
     {
      "id": "30643694950",
@@ -17037,8 +17037,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "c7340518f1c041d1",
-     "price": 9.35,
-     "priceEur": 8.59
+     "price": 9.52,
+     "priceEur": 8.77
     },
     {
      "id": "30286545222",
@@ -17056,8 +17056,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "4ed453483799810b",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.08,
+     "priceEur": 0.07
     },
     {
      "id": "30286540005",
@@ -17075,8 +17075,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "cad0d482ca313d70",
-     "price": 2,
-     "priceEur": 1.84
+     "price": 1.79,
+     "priceEur": 1.65
     },
     {
      "id": "30286537339",
@@ -17094,8 +17094,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "4ed453483799810b",
-     "price": 0.15,
-     "priceEur": 0.14
+     "price": 0.08,
+     "priceEur": 0.07
     },
     {
      "id": "28619665790",
@@ -17113,8 +17113,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "0c238f5eb9d850f1",
-     "price": 0.92,
-     "priceEur": 0.85
+     "price": 0.93,
+     "priceEur": 0.86
     },
     {
      "id": "28619652508",
@@ -17133,7 +17133,7 @@
      "souvenir": false,
      "image": "68fcc697acebe0f4",
      "price": 20.9,
-     "priceEur": 19.21
+     "priceEur": 19.25
     },
     {
      "id": "28179879993",
@@ -17152,7 +17152,7 @@
      "souvenir": false,
      "image": "bcb37e5e0a73dfb7",
      "price": 1916.05,
-     "priceEur": 1761.08
+     "priceEur": 1765.13
     },
     {
      "id": "27770856656",
@@ -17171,7 +17171,7 @@
      "souvenir": false,
      "image": "0897eb525b31b191",
      "price": 85.51,
-     "priceEur": 78.59
+     "priceEur": 78.77
     },
     {
      "id": "27770856655",
@@ -17189,8 +17189,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "a6f9dc506e218af0",
-     "price": 42.47,
-     "priceEur": 39.03
+     "price": 42.45,
+     "priceEur": 39.11
     },
     {
      "id": "27275000159",
@@ -17208,8 +17208,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6bebf4da3b247ba8",
-     "price": 189.67,
-     "priceEur": 174.33
+     "price": 189.7,
+     "priceEur": 174.76
     },
     {
      "id": "25705590368",
@@ -17227,8 +17227,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "5fbbd590d6e61f4c",
-     "price": 51.77,
-     "priceEur": 47.58
+     "price": 51.98,
+     "priceEur": 47.89
     },
     {
      "id": "25704622822",
@@ -17246,8 +17246,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "1a4989edd957c399",
-     "price": 28.15,
-     "priceEur": 25.87
+     "price": 29.6,
+     "priceEur": 27.27
     },
     {
      "id": "25301728498",
@@ -17265,8 +17265,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "2fa57b85f51ab6ee",
-     "price": 41.77,
-     "priceEur": 38.39
+     "price": 41.49,
+     "priceEur": 38.22
     },
     {
      "id": "23530883535",
@@ -17285,7 +17285,7 @@
      "souvenir": false,
      "image": "a3ceca99ea2c98b0",
      "price": 22.89,
-     "priceEur": 21.04
+     "priceEur": 21.09
     },
     {
      "id": "19248216121",
@@ -17303,8 +17303,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "84d6c88c237b1ab1",
-     "price": 38.97,
-     "priceEur": 35.82
+     "price": 36.56,
+     "priceEur": 33.68
     },
     {
      "id": "17072524978",
@@ -17322,8 +17322,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "e0fb6120c58f6eab",
-     "price": 0.18,
-     "priceEur": 0.17
+     "price": 0.14,
+     "priceEur": 0.13
     },
     {
      "id": "14064906031",
@@ -17342,7 +17342,7 @@
      "souvenir": true,
      "image": "a85e9cb207060d89",
      "price": 56.85,
-     "priceEur": 52.25
+     "priceEur": 52.37
     },
     {
      "id": "8912623149",
@@ -17360,8 +17360,8 @@
      "statTrak": false,
      "souvenir": true,
      "image": "3c9b5185fd8eaa01",
-     "price": 0.11,
-     "priceEur": 0.1
+     "price": 0.16,
+     "priceEur": 0.15
     },
     {
      "id": "8458964691",
@@ -17379,8 +17379,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "9e398e4a806a85ab",
-     "price": 13.7,
-     "priceEur": 12.59
+     "price": 14.07,
+     "priceEur": 12.96
     },
     {
      "id": "6030551108",
@@ -17398,8 +17398,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "4215388c4b808b8b",
-     "price": 16.86,
-     "priceEur": 15.5
+     "price": 15.77,
+     "priceEur": 14.53
     },
     {
      "id": "5017186386",
@@ -17417,8 +17417,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "befbfd8adf4d33cc",
-     "price": 500,
-     "priceEur": 459.56
+     "price": 493.21,
+     "priceEur": 454.36
     },
     {
      "id": "4054334611",
@@ -17436,8 +17436,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4d0c6f64e7e59636",
-     "price": 1200,
-     "priceEur": 1102.94
+     "price": 1251.19,
+     "priceEur": 1152.64
     }
    ]
   },
@@ -17446,7 +17446,7 @@
    "steamid": "76561198200982290",
    "team": "FURIA",
    "status": "public",
-   "updated": "09/12/2026",
+   "updated": "10/12/2026",
    "items": [
     {
      "id": "54401302003",
@@ -17464,8 +17464,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d816dfec30a10a2a",
-     "price": 8052.36,
-     "priceEur": 7401.07
+     "price": 8993.21,
+     "priceEur": 8284.85
     },
     {
      "id": "54400955231",
@@ -17483,8 +17483,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "1d8e120937e1a7aa",
-     "price": 670,
-     "priceEur": 615.81
+     "price": 670.82,
+     "priceEur": 617.98
     },
     {
      "id": "54241975639",
@@ -17503,7 +17503,7 @@
      "souvenir": false,
      "image": "829dfe48385edddb",
      "price": 8721.58,
-     "priceEur": 8016.16
+     "priceEur": 8034.62
     },
     {
      "id": "54167422855",
@@ -17522,7 +17522,7 @@
      "souvenir": false,
      "image": "0c7f1c179517c3ec",
      "price": 5870,
-     "priceEur": 5395.22
+     "priceEur": 5407.65
     },
     {
      "id": "54167422854",
@@ -17540,8 +17540,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "fdc679fabd5fa3e6",
-     "price": 610.55,
-     "priceEur": 561.17
+     "price": 615.94,
+     "priceEur": 567.43
     },
     {
      "id": "54154029542",
@@ -17559,8 +17559,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "12203327492be914",
-     "price": 20.88,
-     "priceEur": 19.19
+     "price": 21.13,
+     "priceEur": 19.47
     },
     {
      "id": "54154029541",
@@ -17578,8 +17578,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4387e9ff486e958f",
-     "price": 80.59,
-     "priceEur": 74.07
+     "price": 80.22,
+     "priceEur": 73.9
     },
     {
      "id": "54154029540",
@@ -17597,8 +17597,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "90f4f7551e326029",
-     "price": 29.49,
-     "priceEur": 27.1
+     "price": 29.51,
+     "priceEur": 27.19
     },
     {
      "id": "53349310644",
@@ -17616,8 +17616,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "4387e9ff486e958f",
-     "price": 80.59,
-     "priceEur": 74.07
+     "price": 80.22,
+     "priceEur": 73.9
     },
     {
      "id": "52838400807",
@@ -17768,8 +17768,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "1bdf5e529ca98df8",
-     "price": 0.46,
-     "priceEur": 0.42
+     "price": 0.47,
+     "priceEur": 0.43
     },
     {
      "id": "52243922704",
@@ -17787,8 +17787,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "e030a3040f25d3b8",
-     "price": 0.29,
-     "priceEur": 0.27
+     "price": 0.24,
+     "priceEur": 0.22
     },
     {
      "id": "52243919884",
@@ -17825,8 +17825,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "17685d8897a90dde",
-     "price": 0.12,
-     "priceEur": 0.11
+     "price": 0.13,
+     "priceEur": 0.12
     },
     {
      "id": "52243915640",
@@ -17844,8 +17844,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "7113313ab3692b87",
-     "price": 0.39,
-     "priceEur": 0.36
+     "price": 0.26,
+     "priceEur": 0.24
     },
     {
      "id": "52243913908",
@@ -17882,8 +17882,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "5dc10fef6463a241",
-     "price": 3.02,
-     "priceEur": 2.78
+     "price": 3.03,
+     "priceEur": 2.79
     },
     {
      "id": "49355989682",
@@ -17901,8 +17901,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "244f2405d930e8cb",
-     "price": 27.98,
-     "priceEur": 25.72
+     "price": 28.08,
+     "priceEur": 25.87
     },
     {
      "id": "49341404282",
@@ -17920,8 +17920,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "6ada61862ad28ba1",
-     "price": 1291.35,
-     "priceEur": 1186.9
+     "price": 1282.13,
+     "priceEur": 1181.14
     },
     {
      "id": "48331782939",
@@ -17939,8 +17939,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "a5d64a734b7d0e6e",
-     "price": 2.91,
-     "priceEur": 2.67
+     "price": 2.93,
+     "priceEur": 2.7
     },
     {
      "id": "48176837266",
@@ -17958,8 +17958,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "fb72675da9cd9dc3",
-     "price": 2.58,
-     "priceEur": 2.37
+     "price": 2.54,
+     "priceEur": 2.34
     },
     {
      "id": "47851663666",
@@ -18072,8 +18072,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "f6b2c3340b8d9a9a",
-     "price": 0.91,
-     "priceEur": 0.84
+     "price": 0.88,
+     "priceEur": 0.81
     },
     {
      "id": "47842909939",
@@ -18091,8 +18091,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d7dd023f2b687b95",
-     "price": 0.92,
-     "priceEur": 0.85
+     "price": 0.93,
+     "priceEur": 0.86
     },
     {
      "id": "47842440583",
@@ -18186,8 +18186,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "26a46c8602a1b394",
-     "price": 0.19,
-     "priceEur": 0.17
+     "price": 0.2,
+     "priceEur": 0.18
     },
     {
      "id": "47842335975",
@@ -18205,8 +18205,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "8e202dfca0a05916",
-     "price": 0.4,
-     "priceEur": 0.37
+     "price": 0.5,
+     "priceEur": 0.46
     },
     {
      "id": "47588751245",
@@ -18224,8 +18224,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "371191e589603607",
-     "price": 2.49,
-     "priceEur": 2.29
+     "price": 2.44,
+     "priceEur": 2.25
     },
     {
      "id": "47588747019",
@@ -18244,7 +18244,7 @@
      "souvenir": false,
      "image": "cd195f1c9ee4c107",
      "price": 3.19,
-     "priceEur": 2.93
+     "priceEur": 2.94
     },
     {
      "id": "47588743823",
@@ -18262,8 +18262,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "d5a805f82569bf9e",
-     "price": 0.66,
-     "priceEur": 0.61
+     "price": 0.65,
+     "priceEur": 0.6
     },
     {
      "id": "47588732615",
@@ -18281,8 +18281,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "dd832425154c8842",
-     "price": 0.38,
-     "priceEur": 0.35
+     "price": 0.37,
+     "priceEur": 0.34
     },
     {
      "id": "46952475574",
@@ -18320,7 +18320,7 @@
      "souvenir": false,
      "image": "3da5380ecf66e813",
      "price": 8.9,
-     "priceEur": 8.18
+     "priceEur": 8.2
     },
     {
      "id": "46367769491",
@@ -18339,7 +18339,7 @@
      "souvenir": false,
      "image": "746122c82439453a",
      "price": 11.82,
-     "priceEur": 10.86
+     "priceEur": 10.89
     },
     {
      "id": "45844955521",
@@ -18357,8 +18357,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "09b888b571085852",
-     "price": 0.67,
-     "priceEur": 0.62
+     "price": 0.69,
+     "priceEur": 0.64
     },
     {
      "id": "45844866520",
@@ -18376,8 +18376,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "a499a607b36e294c",
-     "price": 0.09,
-     "priceEur": 0.08
+     "price": 0.06,
+     "priceEur": 0.06
     },
     {
      "id": "45844803553",
@@ -18434,7 +18434,7 @@
      "souvenir": false,
      "image": "77d0407bd9a96be8",
      "price": 650,
-     "priceEur": 597.43
+     "priceEur": 598.8
     },
     {
      "id": "45040815345",
@@ -18452,8 +18452,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "0bd132fe7c79fbce",
-     "price": 0.05,
-     "priceEur": 0.05
+     "price": 0.04,
+     "priceEur": 0.04
     },
     {
      "id": "44626650822",
@@ -18471,8 +18471,8 @@
      "statTrak": false,
      "souvenir": false,
      "image": "34883fd206a60b30",
-     "price": 3.76,
-     "priceEur": 3.46
+     "price": 3.75,
+     "priceEur": 3.45
     },
     {
      "id": "44223356746",
@@ -18490,8 +18490,8 @@
      "statTrak": true,
      "souvenir": false,
      "image": "23fa15286e541f3f",
-     "price": 0.37,
-     "priceEur": 0.34
+     "price": 0.4,
+     "priceEur": 0.37
     },
     {
      "id": "44223354802",
@@ -18529,7 +18529,7 @@
      "souvenir": true,
      "image": "35284d1a786dbe0d",
      "price": 1.3,
-     "priceEur": 1.19
+     "priceEur": 1.2
     },
     {
      "id": "41234768413",
@@ -18669,7 +18669,7 @@
  ],
  "prices": {
   "source": "CSFloat",
-  "updated": "09/12/2026",
-  "usdPerEur": 1.088
+  "updated": "10/12/2026",
+  "usdPerEur": 1.0855
  }
 }
